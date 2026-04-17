@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "steam-collector"
+version = "0.1.0"
+description = "Projeto base para coleta e exportacao de dados da Steam."
+authors = ["Steam Collector"]
+readme = "README.md"
+packages = [{ include = "steam_collector", from = "src" }]
+
+[tool.poetry.scripts]
+steam-collector = "steam_collector.presentation.cli:main"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+
+[build-system]
+requires = ["poetry-core>=1.9.0"]
+build-backend = "poetry.core.masonry.api"
